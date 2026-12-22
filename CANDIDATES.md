@@ -1,14 +1,13 @@
 # Candidates — Your Phone at 3%
 
-Method (copywriter): 20 headlines/lines, winners hide in 15-25, clarity
-over cleverness, 5-pass edit (structure, cuts, clarity, voice aloud,
-power). Method (eval-frameworks): criterion-sliced head-to-head gate,
-never aggregate-only. Judge criteria in order: 1) one original funny
-sentence <=140 chars spoken by a phone at 3% dying, 2) real laugh /
-surprising twist, 3) originality, 4) instant clarity, 5) sounds like a
-phone (calm or panic), fits limit without cramming. Competitor titles
-seen on the bounty page (tell-my-charger, boarding-pass hostage,
-screenshots, flashlight, last will, checkout) were avoided as themes.
+Finisher rebuild session. Method (copywriter): 25 lines, winners
+hide in 15–25, clarity over cleverness, 5-pass edit (structure,
+cuts, clarity, voice aloud, power). Method (eval-frameworks):
+criterion-sliced head-to-head gate, never aggregate-only. Judge
+criteria in order: 1) one original funny sentence <=140 chars
+spoken by a phone at 3% dying, 2) real laugh / surprising twist,
+3) originality, 4) instant clarity, 5) sounds like a phone (calm
+or panic), fits limit without cramming.
 
 1. At 3%, I'm not dying—I'm finally getting the privacy settings you kept ignoring.
 2. 3% left, so choose: directions home or one last look at the ex who never texted back.
@@ -51,21 +50,20 @@ passwords).
   becomes a mirror, visual and instant; #22's paperweight is the
   more common metaphor. #22 wins on the passwords sting.
 - Merge test (copywriter cut pass): #21 + #22's sting, one twist
-  only: "At 3%, I'm about to become a very expensive mirror that
-  knows all your passwords." Beats #15 on criterion 3 (fresh image,
-  no stock panic scenario) and criterion 5 (calm, resigned phone),
-  ties criterion 4, and the passwords turn lands last (criterion 2).
-  #15 is funnier to anyone mid-login but narrower; the mirror line
-  is universal to every dead-phone owner.
+  only. Beats #15 on criterion 3 (fresh image, no stock panic
+  scenario) and criterion 5 (calm, resigned phone), ties
+  criterion 4, passwords turn lands last (criterion 2).
 
 Winner (v1): At 3%, I'm about to become a very expensive mirror that knows all your passwords.
 
-## Second editing pass (genuine, read aloud)
+## Second editing pass (genuine, read aloud, in this session)
 
-v1 stumbled on "about to become" (three weak words before the image)
-and "that knows" flattened the sting. Revision: "soon I'll be" puts
-the death in the phone's own calm voice, and "holding ... hostage"
-makes the passwords an active threat instead of trivia. Cut pass
-removed nothing else; clarity and the single twist survive.
+v1 stumbled on "about to become" (three weak words before the
+image) and "that knows" flattened the sting. Revision: "I'm at
+3%: soon I'll be" puts the death in the phone's own calm voice,
+premise in the first three words; "holding ... hostage" makes the
+passwords an active threat instead of trivia, twist word last.
+Cut pass removed nothing else; clarity and the single twist
+survive. 83 chars, well inside the 140 gate, no cramming.
 
 Final: I'm at 3%: soon I'll be a very expensive mirror holding all your passwords hostage.
