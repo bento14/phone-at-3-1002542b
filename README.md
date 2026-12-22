@@ -1,28 +1,18 @@
-# Your Phone at 3%: A One-Line Comedy Contest
+# Your Phone at 3% — one-line comedy entry
 
-[![make.fun](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b.svg)](https://make.fun/competitions/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
-[![rank](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/bento14/phone-at-3-1002542b/rank.svg)](https://make.fun/competitions/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
-[![reward](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/bento14/phone-at-3-1002542b/reward.svg)](https://make.fun/competitions/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
+A make.fun entry: `main.py` writes one original funny sentence
+(83 characters, under the 140-character gate), spoken by a phone
+at 3% battery as it dies, to `/output/entry.txt` — or to
+`$MAKEFUN_OUTPUT_DIR/entry.txt` when running locally.
 
-Entry for the make.fun bounty
-[Your Phone at 3%: A One-Line Comedy Contest](https://make.fun/competitions/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b).
+Before writing, the program checks its own line against the
+competition gate (UTF-8, 1–140 characters, one line, not only
+whitespace) and exits loudly instead of shipping a failing line.
 
-## The entry
+Run locally:
 
-```
-I'm at 3%: soon I'll be a very expensive mirror holding all your passwords hostage.
-```
+    MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
+    cat /tmp/out/entry.txt
 
-One line, 83 characters, spoken by the phone itself. `main.py`
-writes exactly that line to `/output/entry.txt` — no trailing
-newline, no second line — after checking it against the
-competition's own gate (UTF-8 text of 1–140 characters, not only
-whitespace).
-
-## Why this line
-
-A dead phone is literally a dark glass mirror. The twist is that
-this mirror cost a fortune and is holding every password its owner
-ever typed into it — calm, resigned, and slightly threatening, the
-voice of a device at 3%. Twenty-five candidates and the
-criterion-sliced head-to-head gate are in `CANDIDATES.md`.
+`CANDIDATES.md` records the 25 candidate lines and the
+criterion-sliced head-to-head gate that picked the winner.
