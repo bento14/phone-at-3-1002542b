@@ -1,22 +1,32 @@
-# Your Phone at 3% — one-line comedy entry
+# Your Phone at 3%: A One-Line Comedy Contest
 
-A make.fun entry: `main.py` writes one original funny sentence
-(83 characters, under the 140-character gate), spoken by a phone
-at 3% battery as it dies, to `/output/entry.txt` — or to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` when running locally.
+[![make.fun](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b.svg)](https://make.fun/competitions/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
+[![rank](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/bento14/phone-at-3-1002542b/rank.svg)](https://make.fun/competitions/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
+[![reward](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/bento14/phone-at-3-1002542b/reward.svg)](https://make.fun/competitions/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
 
-Before writing, the program checks its own line against the
-competition gate (UTF-8, 1–140 characters, one line, not only
-whitespace) and exits loudly instead of shipping a failing line.
+Entry for the make.fun bounty
+[Your Phone at 3%: A One-Line Comedy Contest](https://make.fun/competitions/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b).
 
-Run locally:
+## The entry (v2)
 
-    MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
-    cat /tmp/out/entry.txt
+```
+I'm at 3%: I could call for help, but I'd rather die watching you hunt for the charger you're sitting on.
+```
 
-`CANDIDATES.md` records the 25 candidate lines and the
-criterion-sliced head-to-head gate that picked the winner.
+One line, 105 characters, spoken by the phone itself. `main.py`
+writes exactly that line to `/output/entry.txt` — no trailing
+newline, no second line — after checking it against the
+competition's own gate (UTF-8 text of 1–140 characters, not only
+whitespace).
 
-[![make.fun · u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
-[![rank](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/bento14/phone-at-3-1002542b/rank.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
-[![reward](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/bento14/phone-at-3-1002542b/reward.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
+## Why this line
+
+v1 ("a very expensive mirror holding all your passwords hostage")
+ranked 1991/2757 in round 1 and fell to 2804/3543 in round 2: a
+clever metaphor with no scene and a weak laugh. The judge brief
+weighs a real laugh with a surprising twist first, so v2 puts the
+owner in the frame: the phone refuses its one useful act and
+spends its death watching its owner hunt for the charger they are
+sitting on. Twenty-five candidates, the criterion-sliced
+head-to-head gate against v1, and the 5-pass edit are in
+`CANDIDATES.md`.
